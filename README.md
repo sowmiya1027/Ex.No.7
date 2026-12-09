@@ -8,7 +8,7 @@ To develop a prompt-based application using ChatGPT - To demonstrate how to crea
 
 # AI Tools Required: 
 - ChatGPT 
-- Google Gemini
+- Perplexity
   
 # Objective
 
@@ -28,6 +28,11 @@ The assistant can:
 - Suggest wellness tips for a healthy routine.
 - Answer general questions.
 - Adapt its responses based on user preferences and feedback.
+
+##  Problem Statement
+
+Managing daily activities such as assignments, studying, meetings, and personal tasks can be difficult without proper planning. Users may forget deadlines, waste time, or fail to maintain a healthy routine.
+To overcome these problems, a prompt-based Personal Productivity Assistant is designed using ChatGPT. It accepts natural language instructions and generates organised responses to help users manage their daily activities efficiently.
 
 ## Main Prompt
 
@@ -58,10 +63,6 @@ Act as a personal productivity assistant. Accept my daily tasks, classify them a
 Act as an adaptive personal productivity assistant. Manage my daily tasks, organise my schedule, suggest wellness tips, and answer general questions. Consider my available time, deadlines, and explicitly shared preferences. Adapt your suggestions based on my feedback and present the results in a clear format.
 ```
 
-##  Problem Statement
-
-Managing daily activities such as assignments, studying, meetings, and personal tasks can be difficult without proper planning. Users may forget deadlines, waste time, or fail to maintain a healthy routine.
-To overcome these problems, a prompt-based Personal Productivity Assistant is designed using ChatGPT. It accepts natural language instructions and generates organised responses to help users manage their daily activities efficiently.
 
 ## Application Features
 
