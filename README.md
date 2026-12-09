@@ -41,27 +41,22 @@ To overcome these problems, a prompt-based Personal Productivity Assistant is de
 # Prompt Development Stages
 
 ### Stage 1 - Basic Prompt
-```
+
 Act as a personal assistant. Help me organise my daily tasks.
-```
 
 ### Stage 2 – Role-Based Prompt
 
-```
 Act as a personal productivity assistant. Help me organise my daily tasks based on their importance and deadlines.
-```
 
 ### Stage 3 – Detailed Prompt
 
-```
 Act as a personal productivity assistant. Accept my daily tasks, classify them as High, Medium, or Low priority, identify deadlines, and display completed and pending tasks in a table. Suggest which task I should complete first.
-```
+
 
 ### Stage 4 – Advanced Personalised Prompt
 
-```
+
 Act as an adaptive personal productivity assistant. Manage my daily tasks, organise my schedule, suggest wellness tips, and answer general questions. Consider my available time, deadlines, and explicitly shared preferences. Adapt your suggestions based on my feedback and present the results in a clear format.
-```
 
 
 ## Application Features
